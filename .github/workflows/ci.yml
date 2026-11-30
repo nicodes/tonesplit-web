@@ -27,7 +27,7 @@ jobs:
       with:
         persist-credentials: false
     - name: Set up development tools
-      uses: nicodes/tools/setup@46bf98735de2e7fe41cca1042c20c98f5b01824a
+      uses: nicodes/tools/setup@017e6b78a07778b98706b663d5f75dff96649419
       env:
         GH_TOKEN: ${{ github.token }}
       timeout-minutes: 5
