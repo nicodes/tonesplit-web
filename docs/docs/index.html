@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Layer oscillators, explore chords and hear how tones move through a stereo field.">
+  <meta name="theme-color" content="#101419">
+  <meta property="og:title" content="Docs · Tone Split">
+  <meta property="og:description" content="Layer oscillators, explore chords and hear how tones move through a stereo field.">
+  <meta property="og:image" content="https://www.tonesplit.com/assets/oscillator.png">
+  <title>Docs · Tone Split</title>
+  <link rel="canonical" href="https://www.tonesplit.com/docs/">
+  <link rel="icon" href="../assets/tone-split.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../" aria-label="Tone Split home"><img src="../assets/tone-split.svg" width="31" height="31" alt="">Tone Split</a>
+      <nav class="navigation" aria-label="Main navigation"><a href="../start/">Quickstart</a><a href="../docs/" aria-current="page">Docs</a><a href="https://github.com/nicodes/tonesplit-web">GitHub</a></nav>
+    </div>
+  </header>
+  <main id="main">
+<div class="docs-layout wrap">
+  <aside class="on-page">
+    <nav aria-label="On this page">
+      <details open><summary>Oscillator settings</summary><div class="on-page-subsections" role="group" aria-label="Oscillator settings topics"><a href="#settings">Add and remove voices</a>
+<a href="#waveform">Change waveform</a>
+<a href="#values">Set exact values</a></div></details>
+      <details open><summary>Stereo and playback</summary><div class="on-page-subsections" role="group" aria-label="Stereo and playback topics"><a href="#stereo">Read the stereo scope</a>
+<a href="#audio-help">If nothing plays</a></div></details>
+      <details open><summary>Chords and examples</summary><div class="on-page-subsections" role="group" aria-label="Chords and examples topics"><a href="#presets">Add a chord</a>
+<a href="#beats">Compare two beat rates</a></div></details>
+    </nav>
+  </aside>
+  <article class="article">
+    <h1 class="visually-hidden">Docs</h1>
+<section>
+  <h2 id="settings">Oscillator settings</h2>
+<div class="docs-sections">
+<section>
+  <h3 id="add">Add and remove voices</h3>
+<p>Choose <strong>+ OSC</strong> to add a 440 Hz sine wave. The on/off switch on each card mutes a voice without clearing its settings. Use the × on a card to remove that oscillator.</p>
+</section>
+<section>
+  <h3 id="waveform">Change waveform</h3>
+<p>Select the waveform name on a card to cycle through sine, square, sawtooth and triangle. Keep the note and level steady to compare how the shape changes the sound.</p>
+</section>
+<section>
+  <h3 id="values">Set exact values</h3>
+<p>Select <strong>Values</strong> to use numeric inputs. Set frequencies from 20 to 2,000 Hz and adjust level and pan. Select <strong>Dials</strong> to return to the knobs.</p><figure class="output"><img src="../assets/values.png" width="680" height="545" alt="Tone Split in Values mode with fields for frequency, gain and stereo pan" loading="lazy"></figure>
+</section>
+</div>
+</section>
+<section>
+  <h2 id="stereo">Stereo and playback</h2>
+<div class="docs-sections">
+<section>
+  <h3 id="channels">Read the stereo scope</h3>
+<p>The top trace area shows voices panned left and the bottom shows voices panned right. Centered voices appear in both. Each trace represents one voice. After you press Stop, the display holds still.</p><figure class="diagram"><figcaption>The audio path</figcaption><ol class="flow"><li><strong>Oscillator</strong><span>Frequency and waveform</span></li><li class="focus-node"><strong>Level</strong><span>Voice volume</span></li><li><strong>Pan</strong><span>Stereo placement</span></li><li><strong>Output</strong><span>Browser audio device</span></li></ol></figure>
+</section>
+<section>
+  <h3 id="audio-help">If nothing plays</h3>
+<p>Press Play and check that at least one oscillator is on with a volume above zero. Confirm your browser tab and system output are unmuted. If audio fails to start, check the selected device and try Play again.</p>
+</section>
+</div>
+</section>
+<section>
+  <h2 id="presets">Chords and examples</h2>
+<div class="docs-sections">
+<section>
+  <h3 id="chords">Add a chord</h3>
+<p>Choose <strong>+ Chord</strong> and select a preset. A new oscillator is added for each note, alongside the voices you already have. Try Amin7 for A, C, E and G.</p><figure class="output"><img src="../assets/chords.png" width="680" height="545" alt="The Add chord picker showing major, minor and seventh chord presets" loading="lazy"></figure>
+</section>
+<section>
+  <h3 id="beats">Compare two beat rates</h3>
+<p>Put a pair of sine voices on the same side of the stereo field. Set them to 220 and 223 Hz using Values. Move the second voice to 226 Hz and listen for the faster pulse. Mute the other voices to hear just that pair.</p>
+</section>
+</div>
+</section>
+
+  </article>
+</div>
+  </main>
+</body>
+</html>
