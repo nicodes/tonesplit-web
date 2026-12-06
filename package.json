@@ -18,7 +18,7 @@
     "astro": "^7.4.14"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
+    "@astrojs/check": "^0.9.12",
     "@biomejs/biome": "2.5.14",
     "@types/primer__octicons": "^19.21.0",
     "typescript": "6"
