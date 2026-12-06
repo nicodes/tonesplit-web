@@ -5,7 +5,7 @@
     "": {
       "name": "tonesplit-web",
       "dependencies": {
-        "@primer/octicons": "^19.29.2",
+        "@primer/octicons": "^19.43.0",
         "astro": "^7.3.3",
       },
       "devDependencies": {
@@ -241,7 +241,7 @@
 
     "@oxc-project/types": ["@oxc-project/types@0.150.0", "", {}, "sha512-rDS5/31E9HfPl/CIzGrn0DOlvBbXFseQ5URJ9sYMfstbKLD/c6Gm9vmRzRGDdAXyOIL4zmO37lc9RIwYqVruZw=="],
 
-    "@primer/octicons": ["@primer/octicons@19.38.0", "", { "dependencies": { "object-assign": "^4.1.1" } }, "sha512-YUU2R66aDm72CdjlTyD663sCAjILrHWK2czw+BdTUkzZfcB7bXfO6GNXm22sepLOWKPkLHezVjIHch/KNd8rMg=="],
+    "@primer/octicons": ["@primer/octicons@19.43.0", "", { "dependencies": { "object-assign": "^4.1.1" } }, "sha512-sOFYFCvZm6Nk7SgjfGk801rWIN2XzwsbDrDLzJcQi+YeeFBWMCgEX9OPJc7/9HDYAUF3LeYiAFgXFDWeiPl1kA=="],
 
     "@rolldown/binding-android-arm-eabi": ["@rolldown/binding-android-arm-eabi@1.2.9", "", { "os": "android", "cpu": "arm" }, "sha512-tNISae1QEf/vkb3xkRcjV5SEdzPE97We5IVaa2Z8jSszQPZ8U60B/YCYpw4QI7VidYsBtKavczXf+DyDs9WGxw=="],
 
