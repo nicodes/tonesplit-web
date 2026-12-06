@@ -1,28 +1,19 @@
-<!-- Generated from private documentation source. Do not edit directly. Source SHA256: 2f69eb2b241b7b499595a916171acf33dd3ea09e302ccac60e8aa1c4c0da0bf5 -->
+<!-- Generated from private documentation source. Do not edit directly. Source SHA256: c7fb18ad44c49338db496148da28bbd0ea49943d14dd56ce00c7bab1503e3490 -->
 
 # tonesplit-web
 
 Static website built with Astro.
 
-Install [mise](https://mise.jdx.dev/) and run `mise install`, then run:
+Install [mise](https://mise.jdx.dev/) and run `mise run setup`, then use these tasks.
 
 ```sh
-mise run dev                 # Development server
-mise run check               # Complete applicable source, build and output checks
+mise run dev             # Development server
+mise run check           # Complete source, build and output checks
 mise run build           # Generate dist/
 mise tasks ls            # Inspect tools and available commands
 ```
 
 Ctrl-C stops development. This website needs no runtime credentials or credential `.env` file.
-
-For contributor verification, prepare the pinned helper source before running native tasks:
-
-```sh
-git clone https://github.com/nicodes/tools.git .ci-tools
-git -C .ci-tools checkout --detach 46bf98735de2e7fe41cca1042c20c98f5b01824a
-mise install
-mise run check
-```
 
 Build commands record source and exact regular output hashes. Declared tests produce evidence from the current verification session in `.artifacts/verification`.
 
